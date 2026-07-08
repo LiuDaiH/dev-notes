@@ -1,0 +1,24 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Build artifacts
+build/
+*.exe
+*.dll
+*.obj
+*.o
+*.a
+
+# WorkBuddy
+.workbuddy/
+
+# Temp files
+*.tmp
+*.log
+__pycache__/
